@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Helvetica Neue", Arial, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+html {
+  font-size: 17.5px;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #F1F5F9;
+  font-family: 'Helvetica Neue', Arial, sans-serif;
+  color: #1E293B;
+}
+
+/* Custom class for scrollbars to keep sidebar looking neat */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Base custom animations & card definitions to match Geometric Balance */
+.geometric-card {
+  background: #FFFFFF;
+  border: 1px solid #E2E8F0;
+  border-radius: 12px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+  transition: all 0.2s ease-in-out;
+}
+
+.geometric-card:hover {
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+}
+
+.geometric-btn {
+  background-color: #F8FAFC;
+  border: 1px solid #E2E8F0;
+  border-radius: 8px;
+  transition: all 0.2s;
+}
+
+.geometric-btn:hover {
+  background-color: #F1F5F9;
+  border-color: #CBD5E1;
+}
+
+/* Active buttons and sidebar colors matching #1E293B and #3B82F6 */
+.sidebar-bg {
+  background-color: #1E293B;
+}
+
+.sidebar-border {
+  border-color: #334155;
+}
